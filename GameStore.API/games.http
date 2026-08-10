@@ -1,0 +1,31 @@
+@baseUrl = http://localhost:5166
+
+GET {{baseUrl}}/games
+
+###
+GET {{baseUrl}}/games/8
+
+###
+Post {{baseUrl}}/games
+Content-Type: application/json
+
+{
+    "name" : "Street Fighter II",
+    "genreId" : 1,
+    "price" : 29.99,
+    "releaseDate": "1992-07-15"
+}
+
+###
+Put {{baseUrl}}/games/1
+Content-Type: application/json
+
+{
+    "name": "Street Fighter II Amiilo",
+    "genreId": 2,
+    "price": 39.99,
+    "releaseDate": "1990-07-15"
+  }
+
+###
+Delete {{baseUrl}}/games/2
