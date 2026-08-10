@@ -116,7 +116,7 @@ Example connection string:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YourUsername/GameStore.git
+git clone https://github.com/ZakariaAK94/GameStory
 ```
 
 ### 2. Configure the database
